@@ -25,6 +25,14 @@ export type Dict = {
     relatedTitle: string;
     related: string[];
   };
+  philosophy: {
+    label: string;
+    title: string;
+    fact: string;
+    factNote: string;
+    story: string[];
+    message: string;
+  };
   aboutSection: {
     label: string;
     title: string;
@@ -84,11 +92,23 @@ export const dict: Record<Lang, Dict> = {
     },
     hero: {
       badge: "東京都港区・2026年設立",
-      title: "技術のこと、海外のこと。まとめて相談できる会社です。",
+      title: "小さな会社の技術を、世界へ。",
       subtitle:
-        "AIやDX、海外展開のお手伝いをしています。小さな会社ですが、一つひとつの仕事に丁寧に向き合います。",
+        "AIやDX、海外展開の支援をしています。大きな会社だけが持てる技術を、小さな会社にも届けたい。",
       ctaServices: "事業内容を見る",
       ctaContact: "お問い合わせ",
+    },
+    philosophy: {
+      label: "Our thinking",
+      title: "なぜ、私たちはこれをやるのか。",
+      fact: "日本の企業のうち、約99%は中小企業です。",
+      factNote: "この国の仕事のほとんどを、小さな会社が支えています。",
+      story: [
+        "大きな会社には、技術を専門に扱う部署があります。でも、小さな会社にはそれがありません。現場の人が忙しいまま、AIやDX、海外展開の話だけが前に進んでいく。",
+        "私たちは、その隙間に座りたいと思っています。難しい話を噛み砕き、使える形にして渡す。新しい技術も、海外の顧客も、小さな会社の手の届くところに置く。",
+        "派手なことはしません。一社一社の話を聞き、できることから始める。それを続けた先に、仕事が少し楽になり、働く人が少し笑顔になる。それが私たちの目指すところです。",
+      ],
+      message: "技術は、大きな会社だけのものではない。",
     },
     servicesSection: {
       label: "Services",
@@ -233,11 +253,23 @@ export const dict: Record<Lang, Dict> = {
     },
     hero: {
       badge: "Minato-ku, Tokyo · Established 2026",
-      title: "Tech and overseas business, in one place.",
+      title: "Small company technology, to the world.",
       subtitle:
-        "We help with AI, DX, and expanding overseas. We are a small company, and we take each job seriously.",
+        "We work on AI, DX, and overseas expansion. We believe technology should reach small companies too, not just large ones.",
       ctaServices: "See what we do",
       ctaContact: "Get in touch",
+    },
+    philosophy: {
+      label: "Our thinking",
+      title: "Why we do this.",
+      fact: "About 99% of companies in Japan are small and medium-sized.",
+      factNote: "Most of the work in this country is carried by small companies.",
+      story: [
+        "Large companies have teams dedicated to technology. Small companies usually do not. While the people on the ground are already busy, talk of AI, DX, and overseas expansion keeps moving forward.",
+        "We want to sit in that gap. We break down difficult topics and turn them into something usable. New technology and overseas customers should be within reach of a small company.",
+        "We do not do flashy things. We listen to each company and start with what we can do. If we keep at it, the work gets a little easier and the people doing it smile a little more. That is where we are headed.",
+      ],
+      message: "Technology should not belong only to large companies.",
     },
     servicesSection: {
       label: "Services",

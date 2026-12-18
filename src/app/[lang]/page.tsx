@@ -30,6 +30,29 @@ export default async function HomePage({
         </div>
       </section>
 
+      <section className="philosophy" id="philosophy">
+        <div className="container">
+          <p className="section-label">{t.philosophy.label}</p>
+          <h2 className="philosophy-title">{t.philosophy.title}</h2>
+
+          <div className="philosophy-fact">
+            <p className="fact-number">99<span>%</span></p>
+            <div>
+              <p className="fact-text">{t.philosophy.fact}</p>
+              <p className="fact-note">{t.philosophy.factNote}</p>
+            </div>
+          </div>
+
+          <div className="philosophy-story">
+            {t.philosophy.story.map((p, i) => (
+              <p key={i}>{p}</p>
+            ))}
+          </div>
+
+          <p className="philosophy-message">{t.philosophy.message}</p>
+        </div>
+      </section>
+
       <section className="section" id="services">
         <div className="container">
           <p className="section-label">{t.servicesSection.label}</p>
