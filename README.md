@@ -32,7 +32,7 @@ npm run start   # 本番サーバー
 ### 1. リポジトリを Vercel に接続
 
 1. [Vercel](https://vercel.com) にログインし、**Add New → Project** を選択
-2. このリポジトリ（GitHub: `yano-jun/towa-link-site`）を Import
+2. このリポジトリ（GitHub: `towa-link/towa-link-site`）を Import
 3. Framework Preset が **Next.js** と検出されることを確認
 4. Build Command / Output Directory はデフォルトのままで問題ありません
 5. **Deploy** を実行
