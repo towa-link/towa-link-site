@@ -1,7 +1,7 @@
 :root {
-  --navy: #12304f;
-  --navy-deep: #0d243c;
-  --teal: #0f766e;
+  --navy: #1565c0;
+  --navy-deep: #1976d2;
+  --teal: #1e88e5;
   --ink: #1c2b3a;
   --muted: #62707e;
   --line: #dce3e9;
@@ -122,12 +122,13 @@ main { flex: 1; }
   margin-bottom: 48px;
 }
 .fact-number {
-  font-size: 76px;
+  font-size: 66px;
   font-weight: 700;
   line-height: 1;
   color: var(--teal);
   margin: 0;
   letter-spacing: -0.04em;
+  white-space: nowrap;
 }
 .fact-number span { font-size: 38px; }
 .fact-text { font-size: 18px; font-weight: 600; color: var(--navy); margin: 0 0 6px; }
@@ -325,8 +326,8 @@ main { flex: 1; }
   .philosophy { padding: 64px 0; }
   .philosophy-title { font-size: 24px; margin-bottom: 36px; }
   .philosophy-fact { gap: 20px; padding: 28px 0; }
-  .fact-number { font-size: 56px; }
-  .fact-number span { font-size: 28px; }
+  .fact-number { font-size: 48px; }
+  .fact-number span { font-size: 24px; }
   .fact-text { font-size: 16px; }
   .philosophy-story p { font-size: 15px; line-height: 1.95; }
   .philosophy-message { font-size: 19px; }

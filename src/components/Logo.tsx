@@ -4,9 +4,9 @@ type LogoProps = {
 };
 
 export default function Logo({ compact = false, light = false }: LogoProps) {
-  const accent = light ? "#5ec8c8" : "#0f766e";
-  const node = light ? "#ffffff" : "#12304f";
-  const text = light ? "#ffffff" : "#12304f";
+  const accent = light ? "#8ec5ff" : "#1565c0";
+  const node = light ? "#ffffff" : "#1976d2";
+  const text = light ? "#ffffff" : "#1565c0";
 
   return (
     <span className="logo" aria-label="TOWALINK">

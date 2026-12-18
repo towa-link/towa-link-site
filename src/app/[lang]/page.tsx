@@ -36,7 +36,7 @@ export default async function HomePage({
           <h2 className="philosophy-title">{t.philosophy.title}</h2>
 
           <div className="philosophy-fact">
-            <p className="fact-number">99<span>%</span></p>
+            <p className="fact-number">99.7<span>%</span></p>
             <div>
               <p className="fact-text">{t.philosophy.fact}</p>
               <p className="fact-note">{t.philosophy.factNote}</p>

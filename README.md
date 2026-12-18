@@ -79,4 +79,4 @@ npm run start   # 本番サーバー
 
 ## ロゴ
 
-`src/components/Logo.tsx` に SVG で実装しています（案A / Nexus）。色は `--navy`（`#12304f`）と `--teal`（`#0f766e`）で、`src/app/globals.css` の `:root` で定義しています。
+`src/components/Logo.tsx` に SVG で実装しています（案A / Nexus）。色は `--navy`（`#1565c0`）と `--teal`（`#1e88e5`）で、`src/app/globals.css` の `:root` で定義しています。明るい青系の配色です。
